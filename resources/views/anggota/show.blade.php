@@ -1,4 +1,3 @@
-
 @extends('layout.app')
 @section('title', 'Detail Anggota')
 @section('content')
@@ -30,18 +29,18 @@
 @endphp
 
 <style>
-    .research-detail h1 {
+    .anggota-detail h1 {
         font-size: 40px;
         font-weight: 400;
         margin-bottom: 20px;
     }
 
-    .research-detail p {
+    .anggota-detail p {
         font-size: 15px;
         margin-bottom: 25px;
     }
 
-    .research-detail h5 {
+    .anggota-detail h5 {
         font-size: 18px;
         font-weight: 400;
         line-height: 1.8;
@@ -49,40 +48,40 @@
         white-space: pre-line;
     }
 
-    .research-detail h2 {
+    .anggota-detail h2 {
         font-size: 27px;
         font-weight: 500;
         line-height: 1.5;
         margin-bottom: 25px;
     }
 
-    .research-content {
+    .anggota-detail .research-content {
         font-size: 18px;
         line-height: 1.9;
         color: #444;
         text-align: justify;
     }
 
-    .research-meta {
+    .anggota-detail .research-meta {
         margin-top: 25px;
         font-size: 13px;
         color: #777;
         line-height: 1.8;
     }
 
-    .research-image {
+    .anggota-detail .research-image {
         text-align: center;
         margin-bottom: 25px;
     }
 
-    .research-image img {
+    .anggota-detail .research-image img {
         max-width: 100%;
         height: 300px;
         object-fit: contain;
     }
 </style>
 
-<div class="research-detail">
+<div class="anggota-detail">
 
     <h1>{{ $anggota->nama_anggota }}</h1>
 
@@ -90,7 +89,7 @@
         <img src="{{ url('storage/' . $anggota->image) }}" alt="">
     </div>
 
-    <h1 class="text-center">{{ $jenis }}</h1>
+    <h1 class="text-center" style="font-size: large;">{{ $jenis }}</h1>
 
     <p>{{ $ttl }}</p>
 

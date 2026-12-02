@@ -108,7 +108,7 @@
     }
 
     .main-image img {
-        width: 100%;
+        width: 80%;
         max-height: 450px;
         object-fit: contain;
     }
@@ -148,7 +148,7 @@
 
 <div class="research-detail-content">
 
-    <h2>{{ $judul }}</h2>
+    <h2 style="margin-left: 5%;">{{ $judul }}</h2>
 
     @if (!empty($gambar[0]))
         <div class="main-image">

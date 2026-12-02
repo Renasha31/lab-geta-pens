@@ -320,7 +320,7 @@
     <div class="container">
         @yield('top-content')
 
-        @if (request()->is('penelitian*', 'anggota*', 'berita', 'berita/*', 'login'))
+        @if (request()->is('login'))
             @yield('content')
         @else
             <div class="row">
