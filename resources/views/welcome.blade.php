@@ -38,17 +38,17 @@
 
         <div class="carousel-inner">
             <div class="carousel-item active">
-                <img src="https://i.pinimg.com/1200x/bd/90/87/bd908749d8af201c2d7b6cd21c401143.jpg"
+                <img src="{{ asset('images/lab1.JPG') }}"
                     class="d-block w-100" alt="GETA LAB">
             </div>
 
             <div class="carousel-item">
-                <img src="https://i.pinimg.com/736x/16/82/19/16821954abc9197ce94f7587d17da9c0.jpg"
+                <img src="{{ asset('images/lab10.JPG') }}"
                     class="d-block w-100" alt="GETA LAB">
             </div>
 
             <div class="carousel-item">
-                <img src="https://i.pinimg.com/1200x/be/a2/d5/bea2d5bb3ef3ac9e26bbc1569a2744c9.jpg"
+                <img src="{{ asset('images/lab2.JPG') }}"
                     class="d-block w-100" alt="GETA LAB">
             </div>
         </div>
