@@ -91,7 +91,11 @@
 
     <h1 class="text-center" style="font-size: large;">{{ $jenis }}</h1>
 
-    <p>{{ $ttl }}</p>
+    <div style="border-bottom: 1px solid #ddd;">
+        <div style="width: 30%; border-bottom: 1px solid #4285c5;"></div>
+    </div>
+
+    <p class="mt-3">{{ $ttl }}</p>
 
     <h5>{{ $rpdk }}</h5>
 
