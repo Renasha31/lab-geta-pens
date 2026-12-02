@@ -61,7 +61,7 @@
                 <label>{{ $terjemahkan('Foto Anggota', 'crud_foto_anggota') }}</label>
                 <input type="file" name="image" required class="form-control mb-3">
 
-                <label>{{ $terjemahkan('Riwayat Pendidikan dan Karir', 'crud_rpdk') }}</label>
+                <label>{{ $terjemahkan('Riwayat Pendidikan', 'crud_rpdk') }}</label>
                 <textarea name="rpdk" required cols="30" rows="10" class="form-control mb-3">{{ $anggota->rpdk }}</textarea>
 
                 <button type="submit" class="btn btn-primary float-end">{{ $terjemahkan('Simpan', 'crud_simpan') }}</button>
