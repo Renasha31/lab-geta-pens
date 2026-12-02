@@ -185,7 +185,7 @@
             {{ $penelitian->tanggal }}
         </span>
         <span style="color: #777;">
-            Tim Peneliti: {!! nl2br(e($penelitian->peneliti)) !!}
+            Anggota Peneliti: {!! nl2br(e($penelitian->peneliti)) !!}
         </span>
     </div>
 
