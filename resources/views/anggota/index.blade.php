@@ -68,7 +68,7 @@
                         <th>{{ $terjemahkan('Nama Anggota', 'crud_nama_anggota') }}</th>
                         <th>{{ $terjemahkan('Jenis Anggota', 'crud_jenis_anggota') }}</th>
                         <th>{{ $terjemahkan('Tempat Tanggal Lahir', 'crud_ttl') }}</th>
-                        <th>{{ $terjemahkan('Riwayat Pendidikan Dan Karir', 'crud_rpdk') }}</th>
+                        <th>{{ $terjemahkan('Riwayat Pendidikan', 'crud_rpdk') }}</th>
                         <th>{{ $terjemahkan('Aksi', 'crud_aksi') }}</th>
                     </tr>
 
