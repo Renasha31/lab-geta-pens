@@ -72,7 +72,7 @@
                 <table class="table table-hover table-bordered mb-0 table table-bordered">
                     <tr>
                         <th>{{ $terjemahkan('No', 'crud_no') }}</th>
-                        <th>{{ $terjemahkan('Judul', 'crud_judul') }}</th>
+                        <th>{{ $terjemahkan('Tema', 'crud_judul') }}</th>
                         <th>{{ $terjemahkan('Isi', 'crud_isi') }}</th>
                         <th>{{ $terjemahkan('Tanggal', 'crud_tanggal') }}</th>
                         <th>{{ $terjemahkan('Peneliti', 'crud_peneliti') }}</th>

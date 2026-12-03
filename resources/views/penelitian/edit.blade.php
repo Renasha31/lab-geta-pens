@@ -87,7 +87,7 @@
                 </div>
             @endif
 
-            <label>{{ $terjemahkan('Judul Penelitian', 'crud_judul_penelitian') }}</label>
+            <label>{{ $terjemahkan('Tema Penelitian', 'crud_tema_penelitian') }}</label>
             <input type="text" name="judul"
                 value="{{ old('judul', $penelitian->judul) }}"
                 required class="form-control mb-3">

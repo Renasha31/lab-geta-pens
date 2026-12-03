@@ -44,7 +44,7 @@
         <form action="{{ route('penelitian.store') }}" method="post" enctype="multipart/form-data">
             @csrf
 
-            <label>{{ $terjemahkan('Judul Penelitian', 'crud_judul_penelitian') }}</label>
+            <label>{{ $terjemahkan('Tema Penelitian', 'crud_tema_penelitian') }}</label>
             <input type="text" name="judul" placeholder="{{ $terjemahkan('Masukkan judul penelitian', 'crud_placeholder_judul') }}" required class="form-control mb-3">
 
             <label>{{ $terjemahkan('Isi Penelitian', 'crud_isi_penelitian') }}</label>
